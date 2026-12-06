@@ -5,6 +5,7 @@
  Sanchita Devi ~ Frontend Developer
 
 > bio
+ A demotivated, depressed, anxious software developer trying to find her way in this world
  Based in: Earth
 
 > skills --list
